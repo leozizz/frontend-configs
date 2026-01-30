@@ -1,0 +1,5 @@
+- Use TypeScript strict
+- Nunca use `any`
+- Prefira funções puras
+- Componentes devem ser arrow functions
+- Imports sempre ordenados

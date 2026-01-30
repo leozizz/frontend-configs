@@ -1,0 +1,16 @@
+{
+  "name": "@leozizz/frontend-configs",
+  "version": "1.0.0",
+  "type": "module",
+  "files": [
+    "prettier",
+    "eslint",
+    "tsconfig",
+    "editorconfig",
+    "ai"
+  ],
+  "peerDependencies": {
+    "prettier": ">=3",
+    "eslint": ">=9"
+  }
+}
